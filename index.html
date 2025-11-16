@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORÍROOTS | Heritage Meets Modern Fashion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-content">
+            <h1 class="brand-name">ORÍROOTS</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="#cta">Shop</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content fade-in">
+            <p class="tagline">Heritage Meets Modern Fashion</p>
+            <h2>WEAR YOUR STORY. OWN YOUR ROOTS.</h2>
+            <a href="#collections" class="btn primary-btn">Explore Collections</a>
+        </div>
+        <div class="hero-overlay"></div>
+        </section>
+
+    <section id="about" class="about-section scroll-reveal">
+        <div class="container">
+            <h3>ORÍROOTS: Culture. Pride. Identity.</h3>
+            <p>We are a modern African clothing brand blending TRADITIONAL FABRICS with contemporary streetwear and luxury fashion. Every piece is an artistic expression, designed for the young professional, the creative, and the fashion-forward who seek to represent their DIASPORA IDENTITY WITH CLASS AND CONFIDENCE. Our designs are bold, expressive, and rooted in the stories of the continent.</p>
+            <a href="#" class="btn secondary-btn">Read Our Full Story</a>
+        </div>
+    </section>
+
+    <section id="collections" class="collections-section">
+        <div class="container">
+            <h3 class="scroll-reveal">Our Latest Collections</h3>
+            <div class="collection-grid">
+                <div class="collection-card scroll-reveal">
+                    <div class="card-image"><img src="Images/IMG-20251113-WA0004.jpg" alt=""></div>
+                    <h4>The Royal Rhapsody</h4>
+                    <p>Tailored luxury meets vibrant Kente and Ankara patterns.</p>
+                </div>
+                <div class="collection-card scroll-reveal">
+                    <div class="card-image"><img src="Images/1763216792408.jpg" alt=""></div>
+                    <h4>Street Kings</h4>
+                    <p>Bold streetwear staples, redefined with cultural artistry.</p>
+                </div>
+                <div class="collection-card scroll-reveal">
+                    <div class="card-image"><img src="Images/IMG-20251113-WA0021.jpg" alt=""></div>
+                    <h4>Adire Abstracts</h4>
+                    <p>The timeless beauty of Adire dyeing, presented in modern silhouettes.</p>
+                </div>
+            </div>
+            <a href="#" class="btn primary-btn scroll-reveal">Shop All Categories</a>
+        </div>
+    </section>
+
+    <section id="lookbook" class="lookbook-section">
+        <div class="container"><img src="" alt="">
+            <h3 class="scroll-reveal">The ORÍROOTS Lookbook</h3>
+            <div class="gallery-grid">
+                <div class="gallery-item scroll-reveal"><img src="Images/Screenshot_2025-11-15-18-09-30-408_com.google.android.googlequicksearchbox.jpg" alt=""></div>
+                <div class="gallery-item scroll-reveal"><img src="Images/IMG_20251115_152036.png" alt=""></div>
+                <div class="gallery-item scroll-reveal"><img src="Images/IMG_20251115_152100.png" alt=""></div>
+                <div class="gallery-item scroll-reveal"><img src="Images/1763216792408.jpg" alt=""></div>
+                <div class="gallery-item scroll-reveal"><img src="Images/IMG-20251113-WA0004.jpg" alt=""></div>
+                <div class="gallery-item scroll-reveal"><img src="Images/IMG-20251113-WA0003.jpg" alt=""></div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+<!-- CTA -->
+    <section id="cta" class="cta-section">
+        <div class="cta-content container scroll-reveal">
+            <h2>Ready to Wear Your Identity?</h2>
+            <p>Don't just follow the trend, SET THE CULTURE. Explore the full catalog and find the piece that speaks to your roots.</p>
+            <a href="#" class="btn primary-btn cta-btn">Shop The New Arrivals</a>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+<!-- collection -->
+<div class="header">
+    <h1>Our Product Gallery</h1>
+    <div class="cart-info" onclick="toggleCart()">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </div>
+</div>
+
+<nav class="categories">
+    <button class="nav-btn active" data-category="all">All</button>
+    <button class="nav-btn" data-category="men">Men</button>
+    <button class="nav-btn" data-category="women">Women</button>
+</nav>
+
+<main id="gallery" class="gallery-container">
+    </main>
+
+<div id="cart-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="toggleCart()">&times;</span>
+        <h2>Shopping Cart</h2>
+        <ul id="cart-items">
+            </ul>
+        <div class="cart-total">
+            <strong>Total:</strong> $<span id="cart-total-price">0.00</span>
+        </div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+</div>
+
+
+
+
+
+
+    <!--CONTACT FORM  -->
+
+    <div id="contact" class="contact-container">
+        
+        <section class="form-section">
+            <h2>📞 Get in Touch & Place Delivery</h2>
+            <form id="contact-form">
+                
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Your Message / Product Inquiry</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+                
+                <div class="delivery-toggle">
+                    <input type="checkbox" id="request-delivery" name="request-delivery">
+                    <label for="request-delivery">Request Delivery for a Purchased Item</label>
+                </div>
+
+                <div id="delivery-details" class="hidden">
+                    <h3>📦 Delivery Information</h3>
+                    <div class="input-group">
+                        <label for="order-id">Order ID / Item Description</label>
+                        <input type="text" id="order-id" name="order-id" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="address">Delivery Address</label>
+                        <textarea id="address" name="address" rows="2" required></textarea>
+                    </div>
+                    <div class="input-group">
+                        <label for="phone">Contact Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required pattern="[0-9]{11}">
+                        <small>Format: 11 digits (e.g., 07037280053)</small>
+                    </div>
+                </div>
+
+                <button type="submit" id="submit-btn">Send Message / Request Delivery</button>
+            </form>
+            <p id="form-status" class="status-message"></p>
+        </section>
+
+        <section class="info-section">
+            <h2>📍 Store Location & Contact</h2>
+            
+            <div class="card" style="margin-top:14px;">
+                <h3>Our Location</h3>
+                <!-- Google Maps quick embed for Lagos (works without API key for embeds) -->
+                <div class="map-frame" aria-hidden="false">
+                  <iframe
+                    src="https://www.google.com/maps?q=Lagos,+Nigeria&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Map showing location">
+                  </iframe>
+                </div>
+              </div>
+
+            <div class="whatsapp-contact">
+                <h3>💬 Customer Care</h3>
+                <p>Chat with us instantly for customer service or product questions.</p>
+                <a href="https://wa.me/2347037280053" target="_blank" class="whatsapp-btn">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/1024px-WhatsApp.svg.png" alt="WhatsApp Icon" class="whatsapp-icon">
+                    WhatsApp: 07037280053
+                </a>
+            </div>
+
+            <div class="store-hours">
+                <h3>⏰ Opening Hours</h3>
+                <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                <p>Sat: 10:00 AM - 4:00 PM</p>
+                <p>Sun: Closed</p>
+            </div>
+        </section>
+
+    </div>
+
+
+    
+    
+    
+    
+    
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <p class="brand-name">ORÍROOTS</p>
+                <p>&copy; 2025 OríRoots. All rights reserved.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <p>Follow us on social media for new drops and styling tips.</p>
+                <div class="social-links">
+                    <a href="#"><svg id="instagram" fill="rgb(217, 50, 117)" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="24px" height="24px" viewBox="0 0 169.063 169.063" style="enable-background:new 0 0 169.063 169.063;"
+                        xml:space="preserve">
+                          <g>
+                            <path d="M122.406,0H46.654C20.929,0,0,20.93,0,46.655v75.752c0,25.726,20.929,46.655,46.654,46.655h75.752
+                                                  c25.727,0,46.656-20.93,46.656-46.655V46.655C169.063,20.93,148.133,0,122.406,0z M154.063,122.407
+                                                  c0,17.455-14.201,31.655-31.656,31.655H46.654C29.2,154.063,15,139.862,15,122.407V46.655C15,29.201,29.2,15,46.654,15h75.752
+                                                  c17.455,0,31.656,14.201,31.656,31.655V122.407z" />
+                            <path d="M84.531,40.97c-24.021,0-43.563,19.542-43.563,43.563c0,24.02,19.542,43.561,43.563,43.561s43.563-19.541,43.563-43.561
+                                                  C128.094,60.512,108.552,40.97,84.531,40.97z M84.531,113.093c-15.749,0-28.563-12.812-28.563-28.561
+                                                  c0-15.75,12.813-28.563,28.563-28.563s28.563,12.813,28.563,28.563C113.094,100.281,100.28,113.093,84.531,113.093z" />
+                            <path d="M129.921,28.251c-2.89,0-5.729,1.17-7.77,3.22c-2.051,2.04-3.23,4.88-3.23,7.78c0,2.891,1.18,5.73,3.23,7.78
+                                                  c2.04,2.04,4.88,3.22,7.77,3.22c2.9,0,5.73-1.18,7.78-3.22c2.05-2.05,3.22-4.89,3.22-7.78c0-2.9-1.17-5.74-3.22-7.78
+                                                  C135.661,29.421,132.821,28.251,129.921,28.251z" />
+                          </g>
+                        </svg></a> | <a href="#"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.0" x="0px" y="0px" width="24" height="24" viewBox="0 0 50 50" style="null" class="icon icons8-Facebook-Filled" >    <path d="M40,0H10C4.486,0,0,4.486,0,10v30c0,5.514,4.486,10,10,10h30c5.514,0,10-4.486,10-10V10C50,4.486,45.514,0,40,0z M39,17h-3 c-2.145,0-3,0.504-3,2v3h6l-1,6h-5v20h-7V28h-3v-6h3v-3c0-4.677,1.581-8,7-8c2.902,0,6,1,6,1V17z"></path></svg>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
